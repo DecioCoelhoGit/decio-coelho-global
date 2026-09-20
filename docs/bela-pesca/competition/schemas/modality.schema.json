@@ -40,7 +40,19 @@
       "type": ["object", "null"]
     },
     "teamRules": {
-      "type": ["object", "null"]
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["minParticipants"],
+      "properties": {
+        "minParticipants": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxParticipants": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
     },
     "boatRequired": {
       "type": "boolean"
